@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-16T05:25:09.461Z",
+  "updatedAt": "2026-11-23T06:23:38.725Z",
   "year": 2026,
-  "totalTracked": 145,
+  "totalTracked": 137,
   "sources": [
     "manual",
     "committers.top",
@@ -11,587 +11,605 @@
     {
       "username": "Awan",
       "avatarUrl": "https://github.com/Awan.png?size=80",
-      "totalContributions": 1031578,
-      "weeklyChange": 18,
+      "totalContributions": 1031577,
+      "weeklyChange": 0,
       "currentStreak": 1,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:29.117Z"
-    },
-    {
-      "username": "lalalune",
-      "avatarUrl": "https://github.com/lalalune.png?size=80",
-      "totalContributions": 607308,
-      "weeklyChange": 39159,
-      "currentStreak": 120,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:19.721Z"
+      "lastUpdated": "2026-11-23T06:23:02.651Z"
     },
     {
       "username": "steipete",
       "avatarUrl": "https://github.com/steipete.png?size=80",
-      "totalContributions": 506969,
+      "totalContributions": 502339,
       "weeklyChange": 0,
-      "currentStreak": 140,
+      "currentStreak": 146,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:20:55.504Z"
+      "lastUpdated": "2026-11-23T06:19:35.334Z"
     },
     {
       "username": "senamakel",
       "avatarUrl": "https://github.com/senamakel.png?size=80",
-      "totalContributions": 260325,
-      "weeklyChange": 12932,
-      "currentStreak": 132,
+      "totalContributions": 263883,
+      "weeklyChange": 3558,
+      "currentStreak": 139,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:41.194Z"
+      "lastUpdated": "2026-11-23T06:20:08.774Z"
     },
     {
       "username": "felixonmars",
       "avatarUrl": "https://github.com/felixonmars.png?size=80",
-      "totalContributions": 220909,
-      "weeklyChange": 9011,
-      "currentStreak": 245,
+      "totalContributions": 223136,
+      "weeklyChange": 2227,
+      "currentStreak": 253,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:23.884Z"
+      "lastUpdated": "2026-11-23T06:20:02.021Z"
     },
     {
       "username": "code-yeongyu",
       "avatarUrl": "https://github.com/code-yeongyu.png?size=80",
-      "totalContributions": 158324,
-      "weeklyChange": 9026,
-      "currentStreak": 246,
+      "totalContributions": 165426,
+      "weeklyChange": 7102,
+      "currentStreak": 253,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:23.060Z"
+      "lastUpdated": "2026-11-23T06:21:49.291Z"
     },
     {
       "username": "SufiyanShahidDev",
       "avatarUrl": "https://github.com/SufiyanShahidDev.png?size=80",
-      "totalContributions": 140746,
-      "weeklyChange": 6,
+      "totalContributions": 140748,
+      "weeklyChange": 2,
       "currentStreak": 1,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:30.081Z"
+      "lastUpdated": "2026-11-23T06:23:03.702Z"
     },
     {
       "username": "ptarjan",
       "avatarUrl": "https://github.com/ptarjan.png?size=80",
-      "totalContributions": 110914,
-      "weeklyChange": 18007,
-      "currentStreak": 115,
+      "totalContributions": 133535,
+      "weeklyChange": 22621,
+      "currentStreak": 122,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:02.220Z"
-    },
-    {
-      "username": "NehalAtiq-dev",
-      "avatarUrl": "https://github.com/NehalAtiq-dev.png?size=80",
-      "totalContributions": 108928,
-      "weeklyChange": 0,
-      "currentStreak": 1,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:31.123Z"
-    },
-    {
-      "username": "SAPTARSHI-coder",
-      "avatarUrl": "https://github.com/SAPTARSHI-coder.png?size=80",
-      "totalContributions": 107769,
-      "weeklyChange": 4730,
-      "currentStreak": 366,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:47.161Z"
+      "lastUpdated": "2026-11-23T06:20:30.981Z"
     },
     {
       "username": "samoht",
       "avatarUrl": "https://github.com/samoht.png?size=80",
-      "totalContributions": 98000,
-      "weeklyChange": 5003,
-      "currentStreak": 98,
+      "totalContributions": 125955,
+      "weeklyChange": 27955,
+      "currentStreak": 105,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:45.611Z"
+      "lastUpdated": "2026-11-23T06:21:07.676Z"
+    },
+    {
+      "username": "SAPTARSHI-coder",
+      "avatarUrl": "https://github.com/SAPTARSHI-coder.png?size=80",
+      "totalContributions": 115135,
+      "weeklyChange": 7366,
+      "currentStreak": 366,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:14.783Z"
+    },
+    {
+      "username": "NehalAtiq-dev",
+      "avatarUrl": "https://github.com/NehalAtiq-dev.png?size=80",
+      "totalContributions": 108920,
+      "weeklyChange": 0,
+      "currentStreak": 1,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:23:04.838Z"
     },
     {
       "username": "alexey-milovidov",
       "avatarUrl": "https://github.com/alexey-milovidov.png?size=80",
-      "totalContributions": 96677,
-      "weeklyChange": 1481,
-      "currentStreak": 208,
+      "totalContributions": 99570,
+      "weeklyChange": 2893,
+      "currentStreak": 215,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:40.638Z"
-    },
-    {
-      "username": "Goldziher",
-      "avatarUrl": "https://github.com/Goldziher.png?size=80",
-      "totalContributions": 68890,
-      "weeklyChange": 3738,
-      "currentStreak": 366,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:52.237Z"
-    },
-    {
-      "username": "farhan7reza7",
-      "avatarUrl": "https://github.com/farhan7reza7.png?size=80",
-      "totalContributions": 67540,
-      "weeklyChange": 0,
-      "currentStreak": 1,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:42.806Z"
-    },
-    {
-      "username": "yegor256",
-      "avatarUrl": "https://github.com/yegor256.png?size=80",
-      "totalContributions": 65027,
-      "weeklyChange": 1063,
-      "currentStreak": 366,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:32.551Z"
+      "lastUpdated": "2026-11-23T06:22:14.078Z"
     },
     {
       "username": "lidge-jun",
       "avatarUrl": "https://github.com/lidge-jun.png?size=80",
-      "totalContributions": 64195,
-      "weeklyChange": 2092,
-      "currentStreak": 163,
+      "totalContributions": 79439,
+      "weeklyChange": 15244,
+      "currentStreak": 170,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:23.923Z"
+      "lastUpdated": "2026-11-23T06:21:50.165Z"
     },
     {
-      "username": "tupe12334",
-      "avatarUrl": "https://github.com/tupe12334.png?size=80",
-      "totalContributions": 58955,
-      "weeklyChange": 2046,
-      "currentStreak": 29,
+      "username": "Goldziher",
+      "avatarUrl": "https://github.com/Goldziher.png?size=80",
+      "totalContributions": 77808,
+      "weeklyChange": 8918,
+      "currentStreak": 366,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:19.002Z"
+      "lastUpdated": "2026-11-23T06:20:20.098Z"
     },
     {
-      "username": "XertroV",
-      "avatarUrl": "https://github.com/XertroV.png?size=80",
-      "totalContributions": 57939,
-      "weeklyChange": 2191,
-      "currentStreak": 72,
+      "username": "farhan7reza7",
+      "avatarUrl": "https://github.com/farhan7reza7.png?size=80",
+      "totalContributions": 67460,
+      "weeklyChange": 0,
+      "currentStreak": 2,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:12.703Z"
+      "lastUpdated": "2026-11-23T06:20:10.494Z"
     },
     {
-      "username": "MagicalTux",
-      "avatarUrl": "https://github.com/MagicalTux.png?size=80",
-      "totalContributions": 57921,
-      "weeklyChange": 2348,
-      "currentStreak": 79,
+      "username": "yegor256",
+      "avatarUrl": "https://github.com/yegor256.png?size=80",
+      "totalContributions": 65632,
+      "weeklyChange": 605,
+      "currentStreak": 366,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:12.992Z"
-    },
-    {
-      "username": "arhammaqsood-dev",
-      "avatarUrl": "https://github.com/arhammaqsood-dev.png?size=80",
-      "totalContributions": 54069,
-      "weeklyChange": 7,
-      "currentStreak": 3,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:32.053Z"
-    },
-    {
-      "username": "changkun",
-      "avatarUrl": "https://github.com/changkun.png?size=80",
-      "totalContributions": 53136,
-      "weeklyChange": 654,
-      "currentStreak": 3,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:00.824Z"
+      "lastUpdated": "2026-11-23T06:20:05.053Z"
     },
     {
       "username": "staccDOTsol",
       "avatarUrl": "https://github.com/staccDOTsol.png?size=80",
-      "totalContributions": 52401,
-      "weeklyChange": 8316,
-      "currentStreak": 4,
+      "totalContributions": 64883,
+      "weeklyChange": 12482,
+      "currentStreak": 11,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:03.621Z"
+      "lastUpdated": "2026-11-23T06:20:32.319Z"
+    },
+    {
+      "username": "tupe12334",
+      "avatarUrl": "https://github.com/tupe12334.png?size=80",
+      "totalContributions": 61072,
+      "weeklyChange": 2117,
+      "currentStreak": 36,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:53.709Z"
+    },
+    {
+      "username": "MagicalTux",
+      "avatarUrl": "https://github.com/MagicalTux.png?size=80",
+      "totalContributions": 59370,
+      "weeklyChange": 1449,
+      "currentStreak": 86,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:41.026Z"
+    },
+    {
+      "username": "lalalune",
+      "avatarUrl": "https://github.com/lalalune.png?size=80",
+      "totalContributions": 59358,
+      "weeklyChange": 0,
+      "currentStreak": 54,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:19:59.588Z"
+    },
+    {
+      "username": "XertroV",
+      "avatarUrl": "https://github.com/XertroV.png?size=80",
+      "totalContributions": 58940,
+      "weeklyChange": 1001,
+      "currentStreak": 79,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:21:39.218Z"
+    },
+    {
+      "username": "changkun",
+      "avatarUrl": "https://github.com/changkun.png?size=80",
+      "totalContributions": 56176,
+      "weeklyChange": 3040,
+      "currentStreak": 6,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:29.662Z"
+    },
+    {
+      "username": "arhammaqsood-dev",
+      "avatarUrl": "https://github.com/arhammaqsood-dev.png?size=80",
+      "totalContributions": 54071,
+      "weeklyChange": 2,
+      "currentStreak": 1,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:23:05.740Z"
     },
     {
       "username": "fasterthanlime",
       "avatarUrl": "https://github.com/fasterthanlime.png?size=80",
-      "totalContributions": 51293,
-      "weeklyChange": 1332,
-      "currentStreak": 12,
+      "totalContributions": 51333,
+      "weeklyChange": 40,
+      "currentStreak": 18,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:41.960Z"
-    },
-    {
-      "username": "wizardforcel",
-      "avatarUrl": "https://github.com/wizardforcel.png?size=80",
-      "totalContributions": 49816,
-      "weeklyChange": 92,
-      "currentStreak": 42,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:25.610Z"
-    },
-    {
-      "username": "Jason2866",
-      "avatarUrl": "https://github.com/Jason2866.png?size=80",
-      "totalContributions": 49354,
-      "weeklyChange": 2767,
-      "currentStreak": 7,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:54.906Z"
+      "lastUpdated": "2026-11-23T06:21:10.395Z"
     },
     {
       "username": "alexeygrigorev",
       "avatarUrl": "https://github.com/alexeygrigorev.png?size=80",
-      "totalContributions": 49209,
-      "weeklyChange": 2368,
-      "currentStreak": 295,
+      "totalContributions": 50583,
+      "weeklyChange": 1374,
+      "currentStreak": 301,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:58.452Z"
+      "lastUpdated": "2026-11-23T06:20:25.520Z"
     },
     {
-      "username": "refirst11",
-      "avatarUrl": "https://github.com/refirst11.png?size=80",
-      "totalContributions": 49071,
-      "weeklyChange": 401,
-      "currentStreak": 115,
+      "username": "Jason2866",
+      "avatarUrl": "https://github.com/Jason2866.png?size=80",
+      "totalContributions": 50168,
+      "weeklyChange": 814,
+      "currentStreak": 4,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:14.394Z"
+      "lastUpdated": "2026-11-23T06:20:21.908Z"
     },
     {
-      "username": "rgbkrk",
-      "avatarUrl": "https://github.com/rgbkrk.png?size=80",
-      "totalContributions": 47285,
-      "weeklyChange": 449,
-      "currentStreak": 366,
+      "username": "wizardforcel",
+      "avatarUrl": "https://github.com/wizardforcel.png?size=80",
+      "totalContributions": 50035,
+      "weeklyChange": 219,
+      "currentStreak": 49,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:10.888Z"
-    },
-    {
-      "username": "horsicq",
-      "avatarUrl": "https://github.com/horsicq.png?size=80",
-      "totalContributions": 46532,
-      "weeklyChange": 0,
-      "currentStreak": 366,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:53.171Z"
+      "lastUpdated": "2026-11-23T06:20:04.030Z"
     },
     {
       "username": "mkschreder",
       "avatarUrl": "https://github.com/mkschreder.png?size=80",
-      "totalContributions": 44659,
-      "weeklyChange": 5490,
-      "currentStreak": 36,
+      "totalContributions": 49829,
+      "weeklyChange": 5170,
+      "currentStreak": 42,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:55.911Z"
+      "lastUpdated": "2026-11-23T06:22:25.695Z"
+    },
+    {
+      "username": "refirst11",
+      "avatarUrl": "https://github.com/refirst11.png?size=80",
+      "totalContributions": 49753,
+      "weeklyChange": 682,
+      "currentStreak": 123,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:42.419Z"
+    },
+    {
+      "username": "rgbkrk",
+      "avatarUrl": "https://github.com/rgbkrk.png?size=80",
+      "totalContributions": 47812,
+      "weeklyChange": 527,
+      "currentStreak": 366,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:19:50.560Z"
+    },
+    {
+      "username": "horsicq",
+      "avatarUrl": "https://github.com/horsicq.png?size=80",
+      "totalContributions": 45611,
+      "weeklyChange": 0,
+      "currentStreak": 365,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:21.052Z"
     },
     {
       "username": "xiaolai",
       "avatarUrl": "https://github.com/xiaolai.png?size=80",
-      "totalContributions": 43759,
-      "weeklyChange": 0,
+      "totalContributions": 44147,
+      "weeklyChange": 388,
       "currentStreak": 366,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:33.625Z"
-    },
-    {
-      "username": "qasimmirza96",
-      "avatarUrl": "https://github.com/qasimmirza96.png?size=80",
-      "totalContributions": 39850,
-      "weeklyChange": 87,
-      "currentStreak": 355,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:33.046Z"
-    },
-    {
-      "username": "tokuhirom",
-      "avatarUrl": "https://github.com/tokuhirom.png?size=80",
-      "totalContributions": 39596,
-      "weeklyChange": 767,
-      "currentStreak": 190,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:25.346Z"
-    },
-    {
-      "username": "rsasaki0109",
-      "avatarUrl": "https://github.com/rsasaki0109.png?size=80",
-      "totalContributions": 39247,
-      "weeklyChange": 239,
-      "currentStreak": 71,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:17.359Z"
-    },
-    {
-      "username": "pethers",
-      "avatarUrl": "https://github.com/pethers.png?size=80",
-      "totalContributions": 37823,
-      "weeklyChange": 17,
-      "currentStreak": 132,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:50.038Z"
+      "lastUpdated": "2026-11-23T06:20:06.734Z"
     },
     {
       "username": "Lillecarl",
       "avatarUrl": "https://github.com/Lillecarl.png?size=80",
-      "totalContributions": 37350,
-      "weeklyChange": 3435,
-      "currentStreak": 29,
+      "totalContributions": 42621,
+      "weeklyChange": 5271,
+      "currentStreak": 36,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:53.613Z"
+      "lastUpdated": "2026-11-23T06:22:20.964Z"
+    },
+    {
+      "username": "tokuhirom",
+      "avatarUrl": "https://github.com/tokuhirom.png?size=80",
+      "totalContributions": 40919,
+      "weeklyChange": 1323,
+      "currentStreak": 197,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:52.042Z"
+    },
+    {
+      "username": "qasimmirza96",
+      "avatarUrl": "https://github.com/qasimmirza96.png?size=80",
+      "totalContributions": 39831,
+      "weeklyChange": 0,
+      "currentStreak": 362,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:23:06.824Z"
+    },
+    {
+      "username": "rsasaki0109",
+      "avatarUrl": "https://github.com/rsasaki0109.png?size=80",
+      "totalContributions": 39575,
+      "weeklyChange": 328,
+      "currentStreak": 78,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:43.334Z"
+    },
+    {
+      "username": "pethers",
+      "avatarUrl": "https://github.com/pethers.png?size=80",
+      "totalContributions": 36421,
+      "weeklyChange": 0,
+      "currentStreak": 6,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:24.434Z"
     },
     {
       "username": "harperreed",
       "avatarUrl": "https://github.com/harperreed.png?size=80",
-      "totalContributions": 35037,
-      "weeklyChange": 2368,
-      "currentStreak": 23,
+      "totalContributions": 35830,
+      "weeklyChange": 793,
+      "currentStreak": 29,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:38.930Z"
-    },
-    {
-      "username": "Amey-Thakur",
-      "avatarUrl": "https://github.com/Amey-Thakur.png?size=80",
-      "totalContributions": 33397,
-      "weeklyChange": 0,
-      "currentStreak": 336,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:05.513Z"
-    },
-    {
-      "username": "SimonCropp",
-      "avatarUrl": "https://github.com/SimonCropp.png?size=80",
-      "totalContributions": 32738,
-      "weeklyChange": 0,
-      "currentStreak": 147,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:09.088Z"
+      "lastUpdated": "2026-11-23T06:19:22.355Z"
     },
     {
       "username": "basnijholt",
       "avatarUrl": "https://github.com/basnijholt.png?size=80",
-      "totalContributions": 32577,
-      "weeklyChange": 0,
-      "currentStreak": 366,
+      "totalContributions": 34953,
+      "weeklyChange": 2376,
+      "currentStreak": 365,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:46.470Z"
+      "lastUpdated": "2026-11-23T06:19:29.670Z"
     },
     {
-      "username": "JonnyBurger",
-      "avatarUrl": "https://github.com/JonnyBurger.png?size=80",
-      "totalContributions": 31871,
-      "weeklyChange": 740,
-      "currentStreak": 66,
+      "username": "Amey-Thakur",
+      "avatarUrl": "https://github.com/Amey-Thakur.png?size=80",
+      "totalContributions": 33460,
+      "weeklyChange": 63,
+      "currentStreak": 343,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:04.105Z"
-    },
-    {
-      "username": "nicolas-grekas",
-      "avatarUrl": "https://github.com/nicolas-grekas.png?size=80",
-      "totalContributions": 31133,
-      "weeklyChange": 614,
-      "currentStreak": 64,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:38.513Z"
+      "lastUpdated": "2026-11-23T06:20:33.961Z"
     },
     {
       "username": "terryyin",
       "avatarUrl": "https://github.com/terryyin.png?size=80",
-      "totalContributions": 31111,
-      "weeklyChange": 2569,
-      "currentStreak": 119,
+      "totalContributions": 33345,
+      "weeklyChange": 2234,
+      "currentStreak": 126,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:23.045Z"
+      "lastUpdated": "2026-11-23T06:22:57.684Z"
     },
     {
-      "username": "mithro",
-      "avatarUrl": "https://github.com/mithro.png?size=80",
-      "totalContributions": 30749,
-      "weeklyChange": 0,
-      "currentStreak": 4,
+      "username": "SimonCropp",
+      "avatarUrl": "https://github.com/SimonCropp.png?size=80",
+      "totalContributions": 33092,
+      "weeklyChange": 354,
+      "currentStreak": 154,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:15.059Z"
-    },
-    {
-      "username": "beonespecial112",
-      "avatarUrl": "https://github.com/beonespecial112.png?size=80",
-      "totalContributions": 30318,
-      "weeklyChange": 0,
-      "currentStreak": 271,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:21.751Z"
-    },
-    {
-      "username": "vitormattos",
-      "avatarUrl": "https://github.com/vitormattos.png?size=80",
-      "totalContributions": 30303,
-      "weeklyChange": 1764,
-      "currentStreak": 29,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:49.385Z"
+      "lastUpdated": "2026-11-23T06:21:35.693Z"
     },
     {
       "username": "seo-rii",
       "avatarUrl": "https://github.com/seo-rii.png?size=80",
-      "totalContributions": 29978,
-      "weeklyChange": 707,
-      "currentStreak": 15,
+      "totalContributions": 32570,
+      "weeklyChange": 2592,
+      "currentStreak": 22,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:30.659Z"
+      "lastUpdated": "2026-11-23T06:21:56.104Z"
     },
     {
-      "username": "hahwul",
-      "avatarUrl": "https://github.com/hahwul.png?size=80",
-      "totalContributions": 29121,
-      "weeklyChange": 1044,
-      "currentStreak": 366,
+      "username": "JonnyBurger",
+      "avatarUrl": "https://github.com/JonnyBurger.png?size=80",
+      "totalContributions": 32263,
+      "weeklyChange": 392,
+      "currentStreak": 73,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:34.458Z"
-    },
-    {
-      "username": "standardgalactic",
-      "avatarUrl": "https://github.com/standardgalactic.png?size=80",
-      "totalContributions": 28783,
-      "weeklyChange": 754,
-      "currentStreak": 57,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:06.403Z"
+      "lastUpdated": "2026-11-23T06:22:38.189Z"
     },
     {
       "username": "veltzer",
       "avatarUrl": "https://github.com/veltzer.png?size=80",
-      "totalContributions": 28570,
-      "weeklyChange": 166,
-      "currentStreak": 5,
+      "totalContributions": 31796,
+      "weeklyChange": 3226,
+      "currentStreak": 12,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:10.355Z"
-    },
-    {
-      "username": "debop",
-      "avatarUrl": "https://github.com/debop.png?size=80",
-      "totalContributions": 27705,
-      "weeklyChange": 31,
-      "currentStreak": 2,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:27.392Z"
-    },
-    {
-      "username": "bernaferrari",
-      "avatarUrl": "https://github.com/bernaferrari.png?size=80",
-      "totalContributions": 26915,
-      "weeklyChange": 521,
-      "currentStreak": 29,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:50.880Z"
-    },
-    {
-      "username": "timkpaine",
-      "avatarUrl": "https://github.com/timkpaine.png?size=80",
-      "totalContributions": 26744,
-      "weeklyChange": 655,
-      "currentStreak": 366,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:50.832Z"
+      "lastUpdated": "2026-11-23T06:22:45.479Z"
     },
     {
       "username": "jeffersongoncalves",
       "avatarUrl": "https://github.com/jeffersongoncalves.png?size=80",
-      "totalContributions": 26487,
-      "weeklyChange": 1050,
-      "currentStreak": 120,
+      "totalContributions": 31444,
+      "weeklyChange": 4957,
+      "currentStreak": 128,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:52.012Z"
+      "lastUpdated": "2026-11-23T06:21:20.319Z"
     },
     {
-      "username": "autonome",
-      "avatarUrl": "https://github.com/autonome.png?size=80",
-      "totalContributions": 26103,
-      "weeklyChange": 342,
+      "username": "vitormattos",
+      "avatarUrl": "https://github.com/vitormattos.png?size=80",
+      "totalContributions": 31438,
+      "weeklyChange": 1135,
+      "currentStreak": 37,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:21:15.459Z"
+    },
+    {
+      "username": "nicolas-grekas",
+      "avatarUrl": "https://github.com/nicolas-grekas.png?size=80",
+      "totalContributions": 31431,
+      "weeklyChange": 298,
+      "currentStreak": 1,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:21:05.182Z"
+    },
+    {
+      "username": "hahwul",
+      "avatarUrl": "https://github.com/hahwul.png?size=80",
+      "totalContributions": 31417,
+      "weeklyChange": 2296,
       "currentStreak": 366,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:41.639Z"
+      "lastUpdated": "2026-11-23T06:22:02.437Z"
+    },
+    {
+      "username": "mithro",
+      "avatarUrl": "https://github.com/mithro.png?size=80",
+      "totalContributions": 31185,
+      "weeklyChange": 436,
+      "currentStreak": 11,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:21:41.315Z"
+    },
+    {
+      "username": "bernaferrari",
+      "avatarUrl": "https://github.com/bernaferrari.png?size=80",
+      "totalContributions": 29839,
+      "weeklyChange": 2924,
+      "currentStreak": 36,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:21:17.144Z"
+    },
+    {
+      "username": "standardgalactic",
+      "avatarUrl": "https://github.com/standardgalactic.png?size=80",
+      "totalContributions": 28815,
+      "weeklyChange": 32,
+      "currentStreak": 64,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:34.867Z"
+    },
+    {
+      "username": "beonespecial112",
+      "avatarUrl": "https://github.com/beonespecial112.png?size=80",
+      "totalContributions": 27995,
+      "weeklyChange": 0,
+      "currentStreak": 264,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:56.477Z"
+    },
+    {
+      "username": "debop",
+      "avatarUrl": "https://github.com/debop.png?size=80",
+      "totalContributions": 27958,
+      "weeklyChange": 253,
+      "currentStreak": 12,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:21:53.466Z"
+    },
+    {
+      "username": "timkpaine",
+      "avatarUrl": "https://github.com/timkpaine.png?size=80",
+      "totalContributions": 27326,
+      "weeklyChange": 582,
+      "currentStreak": 366,
+      "source": "manual",
+      "lastUpdated": "2026-11-23T06:19:33.618Z"
     },
     {
       "username": "fire",
       "avatarUrl": "https://github.com/fire.png?size=80",
-      "totalContributions": 25232,
-      "weeklyChange": 559,
-      "currentStreak": 110,
+      "totalContributions": 26142,
+      "weeklyChange": 910,
+      "currentStreak": 118,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:09.474Z"
+      "lastUpdated": "2026-11-23T06:20:37.819Z"
+    },
+    {
+      "username": "autonome",
+      "avatarUrl": "https://github.com/autonome.png?size=80",
+      "totalContributions": 26122,
+      "weeklyChange": 19,
+      "currentStreak": 366,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:15.209Z"
     },
     {
       "username": "can1357",
       "avatarUrl": "https://github.com/can1357.png?size=80",
-      "totalContributions": 24329,
-      "weeklyChange": 359,
-      "currentStreak": 15,
+      "totalContributions": 25179,
+      "weeklyChange": 850,
+      "currentStreak": 22,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:44.390Z"
-    },
-    {
-      "username": "RamiKrispin",
-      "avatarUrl": "https://github.com/RamiKrispin.png?size=80",
-      "totalContributions": 23624,
-      "weeklyChange": 0,
-      "currentStreak": 366,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:21.331Z"
+      "lastUpdated": "2026-11-23T06:22:17.618Z"
     },
     {
       "username": "kzahel",
       "avatarUrl": "https://github.com/kzahel.png?size=80",
-      "totalContributions": 23188,
-      "weeklyChange": 257,
-      "currentStreak": 51,
+      "totalContributions": 23361,
+      "weeklyChange": 173,
+      "currentStreak": 58,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:57.599Z"
+      "lastUpdated": "2026-11-23T06:22:29.408Z"
+    },
+    {
+      "username": "RamiKrispin",
+      "avatarUrl": "https://github.com/RamiKrispin.png?size=80",
+      "totalContributions": 23292,
+      "weeklyChange": 0,
+      "currentStreak": 366,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:20:00.985Z"
     },
     {
       "username": "ThaTiemsz",
       "avatarUrl": "https://github.com/ThaTiemsz.png?size=80",
-      "totalContributions": 21847,
-      "weeklyChange": 607,
-      "currentStreak": 127,
+      "totalContributions": 22195,
+      "weeklyChange": 348,
+      "currentStreak": 134,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:42.717Z"
-    },
-    {
-      "username": "JackWhitmore",
-      "avatarUrl": "https://github.com/JackWhitmore.png?size=80",
-      "totalContributions": 21116,
-      "weeklyChange": 0,
-      "currentStreak": 1,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:14.020Z"
+      "lastUpdated": "2026-11-23T06:22:16.140Z"
     },
     {
       "username": "fabaff",
       "avatarUrl": "https://github.com/fabaff.png?size=80",
-      "totalContributions": 20758,
-      "weeklyChange": 972,
-      "currentStreak": 127,
+      "totalContributions": 20741,
+      "weeklyChange": 0,
+      "currentStreak": 134,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:01.891Z"
+      "lastUpdated": "2026-11-23T06:22:33.482Z"
     },
     {
       "username": "alegauss",
       "avatarUrl": "https://github.com/alegauss.png?size=80",
-      "totalContributions": 19716,
-      "weeklyChange": 1035,
-      "currentStreak": 14,
+      "totalContributions": 20563,
+      "weeklyChange": 847,
+      "currentStreak": 22,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:54.198Z"
+      "lastUpdated": "2026-11-23T06:21:21.628Z"
     },
     {
-      "username": "FabianaCampanari",
-      "avatarUrl": "https://github.com/FabianaCampanari.png?size=80",
-      "totalContributions": 19544,
+      "username": "JackWhitmore",
+      "avatarUrl": "https://github.com/JackWhitmore.png?size=80",
+      "totalContributions": 20325,
       "weeklyChange": 0,
-      "currentStreak": 39,
+      "currentStreak": 1,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:56.665Z"
+      "lastUpdated": "2026-11-23T06:21:40.452Z"
     },
     {
       "username": "leecalcote",
       "avatarUrl": "https://github.com/leecalcote.png?size=80",
-      "totalContributions": 19093,
-      "weeklyChange": 185,
+      "totalContributions": 19510,
+      "weeklyChange": 417,
       "currentStreak": 366,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:54.552Z"
+      "lastUpdated": "2026-11-23T06:19:34.497Z"
+    },
+    {
+      "username": "FabianaCampanari",
+      "avatarUrl": "https://github.com/FabianaCampanari.png?size=80",
+      "totalContributions": 19278,
+      "weeklyChange": 0,
+      "currentStreak": 46,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:21:24.024Z"
+    },
+    {
+      "username": "Vonng",
+      "avatarUrl": "https://github.com/Vonng.png?size=80",
+      "totalContributions": 18942,
+      "weeklyChange": 865,
+      "currentStreak": 5,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:59.166Z"
+    },
+    {
+      "username": "sluongng",
+      "avatarUrl": "https://github.com/sluongng.png?size=80",
+      "totalContributions": 18847,
+      "weeklyChange": 404,
+      "currentStreak": 3,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:19.177Z"
     },
     {
       "username": "JokerJohn",
@@ -600,619 +618,574 @@
       "weeklyChange": 0,
       "currentStreak": 1,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:34.612Z"
-    },
-    {
-      "username": "sluongng",
-      "avatarUrl": "https://github.com/sluongng.png?size=80",
-      "totalContributions": 18443,
-      "weeklyChange": 25,
-      "currentStreak": 6,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:46.089Z"
-    },
-    {
-      "username": "Vonng",
-      "avatarUrl": "https://github.com/Vonng.png?size=80",
-      "totalContributions": 18077,
-      "weeklyChange": 246,
-      "currentStreak": 25,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:24.704Z"
-    },
-    {
-      "username": "mig1023",
-      "avatarUrl": "https://github.com/mig1023.png?size=80",
-      "totalContributions": 17523,
-      "weeklyChange": 0,
-      "currentStreak": 5,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:35.588Z"
+      "lastUpdated": "2026-11-23T06:20:07.736Z"
     },
     {
       "username": "oferchen",
       "avatarUrl": "https://github.com/oferchen.png?size=80",
-      "totalContributions": 17375,
-      "weeklyChange": 122,
-      "currentStreak": 9,
+      "totalContributions": 18578,
+      "weeklyChange": 1203,
+      "currentStreak": 12,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:08.434Z"
+      "lastUpdated": "2026-11-23T06:22:43.498Z"
     },
     {
-      "username": "zhaoolee",
-      "avatarUrl": "https://github.com/zhaoolee.png?size=80",
-      "totalContributions": 17190,
-      "weeklyChange": 0,
-      "currentStreak": 366,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:38.021Z"
+      "username": "roobie",
+      "avatarUrl": "https://github.com/roobie.png?size=80",
+      "totalContributions": 17734,
+      "weeklyChange": 2182,
+      "currentStreak": 62,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:28.176Z"
     },
     {
       "username": "kdroidFilter",
       "avatarUrl": "https://github.com/kdroidFilter.png?size=80",
-      "totalContributions": 17107,
-      "weeklyChange": 0,
-      "currentStreak": 56,
+      "totalContributions": 17672,
+      "weeklyChange": 565,
+      "currentStreak": 63,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:20.745Z"
+      "lastUpdated": "2026-11-23T06:22:55.477Z"
     },
     {
       "username": "FGRibreau",
       "avatarUrl": "https://github.com/FGRibreau.png?size=80",
-      "totalContributions": 17048,
-      "weeklyChange": 532,
-      "currentStreak": 7,
+      "totalContributions": 17591,
+      "weeklyChange": 543,
+      "currentStreak": 13,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:42.925Z"
+      "lastUpdated": "2026-11-23T06:21:11.759Z"
+    },
+    {
+      "username": "mig1023",
+      "avatarUrl": "https://github.com/mig1023.png?size=80",
+      "totalContributions": 17206,
+      "weeklyChange": 0,
+      "currentStreak": 12,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:03.451Z"
     },
     {
       "username": "mxcl",
       "avatarUrl": "https://github.com/mxcl.png?size=80",
-      "totalContributions": 16714,
-      "weeklyChange": 137,
-      "currentStreak": 6,
+      "totalContributions": 16928,
+      "weeklyChange": 214,
+      "currentStreak": 14,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:23.178Z"
+      "lastUpdated": "2026-11-23T06:19:07.411Z"
+    },
+    {
+      "username": "zhaoolee",
+      "avatarUrl": "https://github.com/zhaoolee.png?size=80",
+      "totalContributions": 16631,
+      "weeklyChange": 0,
+      "currentStreak": 366,
+      "source": "manual",
+      "lastUpdated": "2026-11-23T06:19:19.611Z"
     },
     {
       "username": "jolars",
       "avatarUrl": "https://github.com/jolars.png?size=80",
-      "totalContributions": 16009,
-      "weeklyChange": 271,
-      "currentStreak": 15,
+      "totalContributions": 16472,
+      "weeklyChange": 463,
+      "currentStreak": 23,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:51.840Z"
-    },
-    {
-      "username": "crazy-max",
-      "avatarUrl": "https://github.com/crazy-max.png?size=80",
-      "totalContributions": 15849,
-      "weeklyChange": 399,
-      "currentStreak": 7,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:22:46.524Z"
-    },
-    {
-      "username": "mattpocock",
-      "avatarUrl": "https://github.com/mattpocock.png?size=80",
-      "totalContributions": 14759,
-      "weeklyChange": 236,
-      "currentStreak": 22,
-      "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:42.458Z"
+      "lastUpdated": "2026-11-23T06:22:27.293Z"
     },
     {
       "username": "topaxi",
       "avatarUrl": "https://github.com/topaxi.png?size=80",
-      "totalContributions": 14505,
-      "weeklyChange": 584,
-      "currentStreak": 23,
+      "totalContributions": 15790,
+      "weeklyChange": 1285,
+      "currentStreak": 2,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:04.987Z"
+      "lastUpdated": "2026-11-23T06:22:39.079Z"
+    },
+    {
+      "username": "mattpocock",
+      "avatarUrl": "https://github.com/mattpocock.png?size=80",
+      "totalContributions": 15041,
+      "weeklyChange": 282,
+      "currentStreak": 29,
+      "source": "github-api",
+      "lastUpdated": "2026-11-23T06:23:15.947Z"
     },
     {
       "username": "nilbuild",
       "avatarUrl": "https://github.com/nilbuild.png?size=80",
-      "totalContributions": 14302,
-      "weeklyChange": 956,
-      "currentStreak": 37,
+      "totalContributions": 14415,
+      "weeklyChange": 113,
+      "currentStreak": 44,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:48.407Z"
+      "lastUpdated": "2026-11-23T06:23:18.669Z"
+    },
+    {
+      "username": "astahmer",
+      "avatarUrl": "https://github.com/astahmer.png?size=80",
+      "totalContributions": 13669,
+      "weeklyChange": 6,
+      "currentStreak": 2,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:21:12.642Z"
     },
     {
       "username": "taylorotwell",
       "avatarUrl": "https://github.com/taylorotwell.png?size=80",
-      "totalContributions": 13787,
-      "weeklyChange": 1102,
-      "currentStreak": 55,
+      "totalContributions": 13582,
+      "weeklyChange": 0,
+      "currentStreak": 62,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:01.573Z"
-    },
-    {
-      "username": "marinasundstrom",
-      "avatarUrl": "https://github.com/marinasundstrom.png?size=80",
-      "totalContributions": 13434,
-      "weeklyChange": 17,
-      "currentStreak": 1,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:54.477Z"
+      "lastUpdated": "2026-11-23T06:23:31.563Z"
     },
     {
       "username": "kentcdodds",
       "avatarUrl": "https://github.com/kentcdodds.png?size=80",
-      "totalContributions": 13254,
-      "weeklyChange": 223,
-      "currentStreak": 162,
+      "totalContributions": 13503,
+      "weeklyChange": 249,
+      "currentStreak": 168,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:02.799Z"
+      "lastUpdated": "2026-11-23T06:18:54.006Z"
     },
     {
       "username": "PozzettiAndrea",
       "avatarUrl": "https://github.com/PozzettiAndrea.png?size=80",
-      "totalContributions": 12543,
-      "weeklyChange": 1,
+      "totalContributions": 12071,
+      "weeklyChange": 0,
       "currentStreak": 1,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:03.174Z"
+      "lastUpdated": "2026-11-23T06:22:34.769Z"
     },
     {
       "username": "marketcalls",
       "avatarUrl": "https://github.com/marketcalls.png?size=80",
-      "totalContributions": 11779,
-      "weeklyChange": 901,
-      "currentStreak": 36,
+      "totalContributions": 11948,
+      "weeklyChange": 169,
+      "currentStreak": 43,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:48.078Z"
-    },
-    {
-      "username": "arthurzam",
-      "avatarUrl": "https://github.com/arthurzam.png?size=80",
-      "totalContributions": 11230,
-      "weeklyChange": 240,
-      "currentStreak": 11,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:12.165Z"
+      "lastUpdated": "2026-11-23T06:20:15.693Z"
     },
     {
       "username": "alfredang",
       "avatarUrl": "https://github.com/alfredang.png?size=80",
-      "totalContributions": 10876,
-      "weeklyChange": 184,
-      "currentStreak": 108,
+      "totalContributions": 11250,
+      "weeklyChange": 374,
+      "currentStreak": 115,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:27.865Z"
+      "lastUpdated": "2026-11-23T06:23:01.598Z"
     },
     {
       "username": "debpalash",
       "avatarUrl": "https://github.com/debpalash.png?size=80",
-      "totalContributions": 10719,
-      "weeklyChange": 1148,
-      "currentStreak": 26,
+      "totalContributions": 11145,
+      "weeklyChange": 426,
+      "currentStreak": 33,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:21:48.969Z"
+      "lastUpdated": "2026-11-23T06:20:16.568Z"
+    },
+    {
+      "username": "arthurzam",
+      "avatarUrl": "https://github.com/arthurzam.png?size=80",
+      "totalContributions": 10782,
+      "weeklyChange": 0,
+      "currentStreak": 18,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:46.669Z"
     },
     {
       "username": "mitchellh",
       "avatarUrl": "https://github.com/mitchellh.png?size=80",
-      "totalContributions": 9773,
-      "weeklyChange": 1141,
+      "totalContributions": 9895,
+      "weeklyChange": 122,
       "currentStreak": 366,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:19.197Z"
-    },
-    {
-      "username": "jessfraz",
-      "avatarUrl": "https://github.com/jessfraz.png?size=80",
-      "totalContributions": 9465,
-      "weeklyChange": 645,
-      "currentStreak": 46,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:18.145Z"
+      "lastUpdated": "2026-11-23T06:19:03.782Z"
     },
     {
       "username": "filipedeschamps",
       "avatarUrl": "https://github.com/filipedeschamps.png?size=80",
-      "totalContributions": 9323,
-      "weeklyChange": 606,
-      "currentStreak": 46,
+      "totalContributions": 9823,
+      "weeklyChange": 500,
+      "currentStreak": 52,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:50.977Z"
+      "lastUpdated": "2026-11-23T06:23:22.025Z"
     },
     {
-      "username": "Dvurechensky",
-      "avatarUrl": "https://github.com/Dvurechensky.png?size=80",
-      "totalContributions": 8617,
-      "weeklyChange": 37,
-      "currentStreak": 33,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:36.520Z"
-    },
-    {
-      "username": "ThePrimeagen",
-      "avatarUrl": "https://github.com/ThePrimeagen.png?size=80",
-      "totalContributions": 8115,
-      "weeklyChange": 221,
-      "currentStreak": 38,
+      "username": "jessfraz",
+      "avatarUrl": "https://github.com/jessfraz.png?size=80",
+      "totalContributions": 9630,
+      "weeklyChange": 165,
+      "currentStreak": 7,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:19:58.833Z"
-    },
-    {
-      "username": "bestdeejay-design",
-      "avatarUrl": "https://github.com/bestdeejay-design.png?size=80",
-      "totalContributions": 7582,
-      "weeklyChange": 265,
-      "currentStreak": 50,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:39.725Z"
-    },
-    {
-      "username": "developit",
-      "avatarUrl": "https://github.com/developit.png?size=80",
-      "totalContributions": 7537,
-      "weeklyChange": 219,
-      "currentStreak": 68,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:11.401Z"
+      "lastUpdated": "2026-11-23T06:19:02.916Z"
     },
     {
       "username": "diego3g",
       "avatarUrl": "https://github.com/diego3g.png?size=80",
-      "totalContributions": 7320,
-      "weeklyChange": 943,
-      "currentStreak": 8,
+      "totalContributions": 8723,
+      "weeklyChange": 1403,
+      "currentStreak": 16,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:05.607Z"
+      "lastUpdated": "2026-11-23T06:23:35.390Z"
+    },
+    {
+      "username": "Dvurechensky",
+      "avatarUrl": "https://github.com/Dvurechensky.png?size=80",
+      "totalContributions": 8704,
+      "weeklyChange": 87,
+      "currentStreak": 41,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:05.059Z"
+    },
+    {
+      "username": "ThePrimeagen",
+      "avatarUrl": "https://github.com/ThePrimeagen.png?size=80",
+      "totalContributions": 8391,
+      "weeklyChange": 276,
+      "currentStreak": 1,
+      "source": "manual",
+      "lastUpdated": "2026-11-23T06:18:53.077Z"
+    },
+    {
+      "username": "bestdeejay-design",
+      "avatarUrl": "https://github.com/bestdeejay-design.png?size=80",
+      "totalContributions": 7698,
+      "weeklyChange": 116,
+      "currentStreak": 57,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:07.487Z"
+    },
+    {
+      "username": "olegchir",
+      "avatarUrl": "https://github.com/olegchir.png?size=80",
+      "totalContributions": 7633,
+      "weeklyChange": 549,
+      "currentStreak": 9,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:22:08.573Z"
     },
     {
       "username": "StressOzz",
       "avatarUrl": "https://github.com/StressOzz.png?size=80",
-      "totalContributions": 7115,
+      "totalContributions": 7108,
       "weeklyChange": 0,
-      "currentStreak": 48,
+      "currentStreak": 55,
       "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:37.415Z"
-    },
-    {
-      "username": "lupyuen",
-      "avatarUrl": "https://github.com/lupyuen.png?size=80",
-      "totalContributions": 6658,
-      "weeklyChange": 0,
-      "currentStreak": 2,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:24:26.051Z"
+      "lastUpdated": "2026-11-23T06:22:05.950Z"
     },
     {
       "username": "tiangolo",
       "avatarUrl": "https://github.com/tiangolo.png?size=80",
-      "totalContributions": 6476,
-      "weeklyChange": 43,
-      "currentStreak": 3,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:15.274Z"
-    },
-    {
-      "username": "ankane",
-      "avatarUrl": "https://github.com/ankane.png?size=80",
-      "totalContributions": 6395,
+      "totalContributions": 6439,
       "weeklyChange": 0,
-      "currentStreak": 9,
+      "currentStreak": 2,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:40.333Z"
-    },
-    {
-      "username": "midudev",
-      "avatarUrl": "https://github.com/midudev.png?size=80",
-      "totalContributions": 6348,
-      "weeklyChange": 158,
-      "currentStreak": 36,
-      "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:51.816Z"
-    },
-    {
-      "username": "Fayzimurod",
-      "avatarUrl": "https://github.com/Fayzimurod.png?size=80",
-      "totalContributions": 6321,
-      "weeklyChange": 3,
-      "currentStreak": 3,
-      "source": "committers.top",
-      "lastUpdated": "2026-11-16T05:23:38.295Z"
+      "lastUpdated": "2026-11-23T06:18:57.628Z"
     },
     {
       "username": "sindresorhus",
       "avatarUrl": "https://github.com/sindresorhus.png?size=80",
-      "totalContributions": 6152,
-      "weeklyChange": 3,
-      "currentStreak": 84,
+      "totalContributions": 6375,
+      "weeklyChange": 223,
+      "currentStreak": 90,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:19:54.157Z"
+      "lastUpdated": "2026-11-23T06:18:48.196Z"
+    },
+    {
+      "username": "midudev",
+      "avatarUrl": "https://github.com/midudev.png?size=80",
+      "totalContributions": 6367,
+      "weeklyChange": 19,
+      "currentStreak": 42,
+      "source": "github-api",
+      "lastUpdated": "2026-11-23T06:23:22.922Z"
+    },
+    {
+      "username": "ankane",
+      "avatarUrl": "https://github.com/ankane.png?size=80",
+      "totalContributions": 6251,
+      "weeklyChange": 0,
+      "currentStreak": 16,
+      "source": "manual",
+      "lastUpdated": "2026-11-23T06:19:23.258Z"
+    },
+    {
+      "username": "lupyuen",
+      "avatarUrl": "https://github.com/lupyuen.png?size=80",
+      "totalContributions": 6027,
+      "weeklyChange": 0,
+      "currentStreak": 2,
+      "source": "committers.top",
+      "lastUpdated": "2026-11-23T06:23:00.077Z"
     },
     {
       "username": "fatih",
       "avatarUrl": "https://github.com/fatih.png?size=80",
-      "totalContributions": 6000,
-      "weeklyChange": 3,
+      "totalContributions": 5939,
+      "weeklyChange": 0,
       "currentStreak": 1,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:21.303Z"
+      "lastUpdated": "2026-11-23T06:19:05.646Z"
     },
     {
       "username": "ry",
       "avatarUrl": "https://github.com/ry.png?size=80",
-      "totalContributions": 5466,
-      "weeklyChange": 3,
-      "currentStreak": 7,
+      "totalContributions": 5492,
+      "weeklyChange": 26,
+      "currentStreak": 13,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:04.645Z"
+      "lastUpdated": "2026-11-23T06:23:34.192Z"
     },
     {
       "username": "paulirish",
       "avatarUrl": "https://github.com/paulirish.png?size=80",
-      "totalContributions": 5151,
-      "weeklyChange": 202,
-      "currentStreak": 42,
+      "totalContributions": 5204,
+      "weeklyChange": 53,
+      "currentStreak": 49,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:09.160Z"
+      "lastUpdated": "2026-11-23T06:23:38.425Z"
     },
     {
       "username": "yyx990803",
       "avatarUrl": "https://github.com/yyx990803.png?size=80",
-      "totalContributions": 5037,
+      "totalContributions": 5034,
       "weeklyChange": 0,
-      "currentStreak": 3,
+      "currentStreak": 10,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:19:57.479Z"
+      "lastUpdated": "2026-11-23T06:18:51.326Z"
     },
     {
       "username": "JakeWharton",
       "avatarUrl": "https://github.com/JakeWharton.png?size=80",
-      "totalContributions": 4841,
+      "totalContributions": 4810,
       "weeklyChange": 0,
-      "currentStreak": 2,
+      "currentStreak": 7,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:19:56.567Z"
+      "lastUpdated": "2026-11-23T06:18:50.485Z"
+    },
+    {
+      "username": "lucidrains",
+      "avatarUrl": "https://github.com/lucidrains.png?size=80",
+      "totalContributions": 4246,
+      "weeklyChange": 71,
+      "currentStreak": 138,
+      "source": "github-api",
+      "lastUpdated": "2026-11-23T06:23:13.244Z"
     },
     {
       "username": "torvalds",
       "avatarUrl": "https://github.com/torvalds.png?size=80",
-      "totalContributions": 4005,
-      "weeklyChange": 10,
-      "currentStreak": 29,
+      "totalContributions": 4039,
+      "weeklyChange": 34,
+      "currentStreak": 36,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:19:52.653Z"
+      "lastUpdated": "2026-11-23T06:18:47.313Z"
     },
     {
-      "username": "geohot",
-      "avatarUrl": "https://github.com/geohot.png?size=80",
-      "totalContributions": 3443,
-      "weeklyChange": 113,
-      "currentStreak": 29,
+      "username": "antfu",
+      "avatarUrl": "https://github.com/antfu.png?size=80",
+      "totalContributions": 3970,
+      "weeklyChange": 26,
+      "currentStreak": 8,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:44.078Z"
-    },
-    {
-      "username": "addyosmani",
-      "avatarUrl": "https://github.com/addyosmani.png?size=80",
-      "totalContributions": 3304,
-      "weeklyChange": 0,
-      "currentStreak": 2,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:07.690Z"
+      "lastUpdated": "2026-11-23T06:23:20.904Z"
     },
     {
       "username": "DayanEbrar0X",
       "avatarUrl": "https://github.com/DayanEbrar0X.png?size=80",
-      "totalContributions": 3172,
+      "totalContributions": 3139,
       "weeklyChange": 0,
       "currentStreak": 1,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:19:51.098Z"
+      "lastUpdated": "2026-11-23T06:18:46.822Z"
     },
     {
       "username": "Rich-Harris",
       "avatarUrl": "https://github.com/Rich-Harris.png?size=80",
-      "totalContributions": 3096,
-      "weeklyChange": 4,
-      "currentStreak": 7,
+      "totalContributions": 3101,
+      "weeklyChange": 5,
+      "currentStreak": 13,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:14.287Z"
+      "lastUpdated": "2026-11-23T06:18:56.708Z"
     },
     {
       "username": "hiteshchoudhary",
       "avatarUrl": "https://github.com/hiteshchoudhary.png?size=80",
-      "totalContributions": 3029,
-      "weeklyChange": 34,
-      "currentStreak": 27,
+      "totalContributions": 3082,
+      "weeklyChange": 53,
+      "currentStreak": 32,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:40.584Z"
+      "lastUpdated": "2026-11-23T06:23:14.141Z"
     },
     {
       "username": "sharkdp",
       "avatarUrl": "https://github.com/sharkdp.png?size=80",
-      "totalContributions": 2893,
-      "weeklyChange": 61,
-      "currentStreak": 7,
+      "totalContributions": 2956,
+      "weeklyChange": 63,
+      "currentStreak": 13,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:16.206Z"
+      "lastUpdated": "2026-11-23T06:18:58.516Z"
     },
     {
       "username": "guillaumepotier",
       "avatarUrl": "https://github.com/guillaumepotier.png?size=80",
-      "totalContributions": 2370,
-      "weeklyChange": 47,
-      "currentStreak": 4,
+      "totalContributions": 2530,
+      "weeklyChange": 160,
+      "currentStreak": 11,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:25.486Z"
-    },
-    {
-      "username": "mdo",
-      "avatarUrl": "https://github.com/mdo.png?size=80",
-      "totalContributions": 2198,
-      "weeklyChange": 0,
-      "currentStreak": 1,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:06.724Z"
+      "lastUpdated": "2026-11-23T06:19:09.675Z"
     },
     {
       "username": "wesbos",
       "avatarUrl": "https://github.com/wesbos.png?size=80",
-      "totalContributions": 1976,
-      "weeklyChange": 4,
-      "currentStreak": 3,
+      "totalContributions": 1994,
+      "weeklyChange": 18,
+      "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:00.154Z"
-    },
-    {
-      "username": "bradtraversy",
-      "avatarUrl": "https://github.com/bradtraversy.png?size=80",
-      "totalContributions": 1966,
-      "weeklyChange": 37,
-      "currentStreak": 5,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:03.836Z"
+      "lastUpdated": "2026-11-23T06:23:28.734Z"
     },
     {
       "username": "mouredev",
       "avatarUrl": "https://github.com/mouredev.png?size=80",
-      "totalContributions": 1581,
+      "totalContributions": 1550,
       "weeklyChange": 0,
-      "currentStreak": 8,
+      "currentStreak": 15,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:54.975Z"
+      "lastUpdated": "2026-11-23T06:23:25.596Z"
     },
     {
       "username": "pewdiepie-archdaemon",
       "avatarUrl": "https://github.com/pewdiepie-archdaemon.png?size=80",
-      "totalContributions": 1548,
+      "totalContributions": 1549,
       "weeklyChange": 1,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:02.691Z"
-    },
-    {
-      "username": "tpope",
-      "avatarUrl": "https://github.com/tpope.png?size=80",
-      "totalContributions": 1286,
-      "weeklyChange": 0,
-      "currentStreak": 3,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:22.296Z"
+      "lastUpdated": "2026-11-23T06:23:32.387Z"
     },
     {
       "username": "rasbt",
       "avatarUrl": "https://github.com/rasbt.png?size=80",
-      "totalContributions": 1285,
+      "totalContributions": 1283,
       "weeklyChange": 0,
-      "currentStreak": 1,
+      "currentStreak": 4,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:49.277Z"
+      "lastUpdated": "2026-11-23T06:23:19.980Z"
     },
     {
-      "username": "antirez",
-      "avatarUrl": "https://github.com/antirez.png?size=80",
-      "totalContributions": 1178,
-      "weeklyChange": 35,
+      "username": "tpope",
+      "avatarUrl": "https://github.com/tpope.png?size=80",
+      "totalContributions": 1256,
+      "weeklyChange": 0,
       "currentStreak": 3,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:19:55.624Z"
+      "lastUpdated": "2026-11-23T06:19:06.517Z"
     },
     {
       "username": "BurntSushi",
       "avatarUrl": "https://github.com/BurntSushi.png?size=80",
-      "totalContributions": 1171,
-      "weeklyChange": 64,
-      "currentStreak": 9,
+      "totalContributions": 1254,
+      "weeklyChange": 83,
+      "currentStreak": 3,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:17.145Z"
+      "lastUpdated": "2026-11-23T06:18:59.447Z"
+    },
+    {
+      "username": "antirez",
+      "avatarUrl": "https://github.com/antirez.png?size=80",
+      "totalContributions": 1195,
+      "weeklyChange": 17,
+      "currentStreak": 2,
+      "source": "manual",
+      "lastUpdated": "2026-11-23T06:18:49.603Z"
     },
     {
       "username": "gaearon",
       "avatarUrl": "https://github.com/gaearon.png?size=80",
-      "totalContributions": 867,
-      "weeklyChange": 5,
-      "currentStreak": 1,
+      "totalContributions": 914,
+      "weeklyChange": 47,
+      "currentStreak": 4,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:19:57.965Z"
+      "lastUpdated": "2026-11-23T06:18:52.206Z"
     },
     {
       "username": "adrianhajdin",
       "avatarUrl": "https://github.com/adrianhajdin.png?size=80",
       "totalContributions": 838,
-      "weeklyChange": 7,
+      "weeklyChange": 0,
       "currentStreak": 2,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:56.338Z"
+      "lastUpdated": "2026-11-23T06:23:26.491Z"
     },
     {
       "username": "iam-veeramalla",
       "avatarUrl": "https://github.com/iam-veeramalla.png?size=80",
-      "totalContributions": 826,
-      "weeklyChange": 29,
+      "totalContributions": 825,
+      "weeklyChange": 0,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:03.748Z"
+      "lastUpdated": "2026-11-23T06:23:33.306Z"
     },
     {
       "username": "michaelliao",
       "avatarUrl": "https://github.com/michaelliao.png?size=80",
-      "totalContributions": 687,
-      "weeklyChange": 0,
+      "totalContributions": 690,
+      "weeklyChange": 3,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:52.824Z"
+      "lastUpdated": "2026-11-23T06:23:23.750Z"
     },
     {
       "username": "kunal-kushwaha",
       "avatarUrl": "https://github.com/kunal-kushwaha.png?size=80",
-      "totalContributions": 536,
+      "totalContributions": 532,
       "weeklyChange": 0,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:53.760Z"
+      "lastUpdated": "2026-11-23T06:23:24.771Z"
     },
     {
       "username": "ruanyf",
       "avatarUrl": "https://github.com/ruanyf.png?size=80",
-      "totalContributions": 453,
-      "weeklyChange": 5,
+      "totalContributions": 452,
+      "weeklyChange": 0,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:36.610Z"
+      "lastUpdated": "2026-11-23T06:23:10.063Z"
     },
     {
       "username": "karpathy",
       "avatarUrl": "https://github.com/karpathy.png?size=80",
-      "totalContributions": 422,
+      "totalContributions": 412,
       "weeklyChange": 0,
       "currentStreak": 2,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:34.866Z"
+      "lastUpdated": "2026-11-23T06:23:08.345Z"
     },
     {
       "username": "3b1b",
       "avatarUrl": "https://github.com/3b1b.png?size=80",
-      "totalContributions": 386,
-      "weeklyChange": 3,
-      "currentStreak": 1,
+      "totalContributions": 392,
+      "weeklyChange": 6,
+      "currentStreak": 2,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:47.570Z"
-    },
-    {
-      "username": "WebDevSimplified",
-      "avatarUrl": "https://github.com/WebDevSimplified.png?size=80",
-      "totalContributions": 254,
-      "weeklyChange": 4,
-      "currentStreak": 1,
-      "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:08.130Z"
+      "lastUpdated": "2026-11-23T06:23:17.831Z"
     },
     {
       "username": "gustavoguanabara",
       "avatarUrl": "https://github.com/gustavoguanabara.png?size=80",
-      "totalContributions": 249,
-      "weeklyChange": 146,
-      "currentStreak": 3,
+      "totalContributions": 373,
+      "weeklyChange": 124,
+      "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:35.736Z"
+      "lastUpdated": "2026-11-23T06:23:09.168Z"
+    },
+    {
+      "username": "WebDevSimplified",
+      "avatarUrl": "https://github.com/WebDevSimplified.png?size=80",
+      "totalContributions": 252,
+      "weeklyChange": 0,
+      "currentStreak": 1,
+      "source": "github-api",
+      "lastUpdated": "2026-11-23T06:23:37.494Z"
     },
     {
       "username": "llSourcell",
@@ -1221,43 +1194,25 @@
       "weeklyChange": 0,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:58.583Z"
-    },
-    {
-      "username": "getify",
-      "avatarUrl": "https://github.com/getify.png?size=80",
-      "totalContributions": 171,
-      "weeklyChange": 0,
-      "currentStreak": 1,
-      "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:08.795Z"
+      "lastUpdated": "2026-11-23T06:23:27.854Z"
     },
     {
       "username": "rauchg",
       "avatarUrl": "https://github.com/rauchg.png?size=80",
-      "totalContributions": 171,
-      "weeklyChange": 24,
-      "currentStreak": 2,
+      "totalContributions": 178,
+      "weeklyChange": 7,
+      "currentStreak": 1,
       "source": "manual",
-      "lastUpdated": "2026-11-16T05:20:24.037Z"
-    },
-    {
-      "username": "dmalan",
-      "avatarUrl": "https://github.com/dmalan.png?size=80",
-      "totalContributions": 92,
-      "weeklyChange": 5,
-      "currentStreak": 2,
-      "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:57.310Z"
+      "lastUpdated": "2026-11-23T06:19:08.288Z"
     },
     {
       "username": "iamshaunjp",
       "avatarUrl": "https://github.com/iamshaunjp.png?size=80",
-      "totalContributions": 80,
+      "totalContributions": 79,
       "weeklyChange": 0,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:25:06.546Z"
+      "lastUpdated": "2026-11-23T06:23:36.371Z"
     },
     {
       "username": "IDouble",
@@ -1266,16 +1221,7 @@
       "weeklyChange": 0,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:39.014Z"
-    },
-    {
-      "username": "krishnaik06",
-      "avatarUrl": "https://github.com/krishnaik06.png?size=80",
-      "totalContributions": 19,
-      "weeklyChange": 4,
-      "currentStreak": 1,
-      "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:45.889Z"
+      "lastUpdated": "2026-11-23T06:23:11.795Z"
     },
     {
       "username": "rafaballerini",
@@ -1284,16 +1230,7 @@
       "weeklyChange": 0,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:41.585Z"
-    },
-    {
-      "username": "JohnMwendwa",
-      "avatarUrl": "https://github.com/JohnMwendwa.png?size=80",
-      "totalContributions": 8,
-      "weeklyChange": 0,
-      "currentStreak": 1,
-      "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:45.044Z"
+      "lastUpdated": "2026-11-23T06:23:15.069Z"
     },
     {
       "username": "peng-zhihui",
@@ -1302,16 +1239,7 @@
       "weeklyChange": 0,
       "currentStreak": 1,
       "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:37.510Z"
-    },
-    {
-      "username": "CodeWithHarry",
-      "avatarUrl": "https://github.com/CodeWithHarry.png?size=80",
-      "totalContributions": 3,
-      "weeklyChange": 0,
-      "currentStreak": 1,
-      "source": "github-api",
-      "lastUpdated": "2026-11-16T05:24:46.717Z"
+      "lastUpdated": "2026-11-23T06:23:10.897Z"
     }
   ]
 }
